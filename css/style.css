@@ -1,0 +1,504 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Calistoga&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/*Paleta de colores
+#6A74B9
+#000066
+#F5A738
+#FDE9AA
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.header {
+    background-color: white;
+    position: sticky;
+    top: 0;
+    align-self: start;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .625rem 1.25rem;
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #000066;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 1.25rem;
+    padding: 1.25rem;
+}
+.nav-links li a:hover{
+    color:#f5a738;
+}
+
+
+header nav a img {
+    max-width: 5.625rem;
+    height: auto;
+    display: block;
+}
+
+header nav div a img {
+    max-width: 2.5rem;
+    height: auto;
+    margin: 0 3.125rem 0 0;
+}
+
+.carrito {
+    display: flex;
+    align-items: center;
+    gap: .3125rem;
+}
+
+
+header div p {
+    font-family: "Barlow Condensed", sans-serif;
+    color: #000066;
+    font-size: 20px;
+}
+/*Titulos y fondos */
+.bordados-index {
+    width: 100%;
+    display: block;
+}
+
+.fondo-titulo-index {
+    background-image: url(../assets/img/fondohojitas.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 1.875rem 0 1.875rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fondo-titulo-paginas {
+    background-image: url(../assets/img/fondohojitaspaginas.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.titulo-fondo-blanco {
+    background-color: white;
+    border-radius: 50px;
+    padding: 1.25rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: "Calistoga", serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: normal;
+    color: #000066;
+}
+
+.fondo-texto-contacto {
+    background-color: white;
+    border-radius: 50px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.fondo-azul-subtitulo {
+    background-color: #6A74B9;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/*Productos*/
+.titulo-articulos {
+    text-decoration: none;
+    font-size: 1.375rem;
+    font-family: "Calistoga", serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    color: #f5a738;
+}
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 2.8125rem;
+    flex-wrap: wrap;
+    padding: 1.875rem;
+}
+
+.products article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 16.875rem;
+    text-align: center;
+}
+
+.products article img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    margin-bottom: .9375rem;
+}
+
+.products article p {
+    margin-top: 0.5rem;
+    font-family: "Inter", sans-serif;
+    color: #000066;
+    font-size: .8125rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* Grids contacto */
+.grid-container {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+    background-image: url(../assets/img/fondohojitascontacto.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 2rem;
+}
+
+.grid-h1 {
+    text-align: center;
+    font-family: "Calistoga", serif;
+    font-size: 1.875rem;
+    font-weight: 400;
+    font-style: normal;
+    color: #000066;
+
+}
+
+.grid-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid-img img {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.grid-p {
+    max-width: 50rem;
+    line-height: 1.6;
+    margin: 0 auto;
+    padding: 1rem;
+}
+/*Form contacto*/
+.section-form {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    width: 100%;
+}
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;  
+}
+
+.form-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem; 
+    margin: 0 auto;
+    flex-wrap: wrap;
+    width: 21.875rem;
+}
+
+
+.form h2 {
+    text-align: center;
+    font-family: "Calistoga", serif;
+    font-size: 30px;
+    font-weight: 400;
+    font-style: normal;
+    color: #000066;
+    margin-top: 1.875rem;
+}
+.form-input,
+.form-textarea {
+    background-color: #FDE9AA;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 10px;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    color: #000066;
+}
+
+.boton-contacto {
+    background-color:#000066 ;
+    color: white;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 10px;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    max-width: 31.25rem;
+}
+
+.boton-contacto:hover{
+    background-color: #6A74B9;
+}
+
+.form-imputs {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem; 
+    max-width: 43.75rem;
+    margin: 0 auto;
+    margin-top: 1.875rem;
+    flex-wrap: wrap;
+    
+}
+
+.img-form{
+    grid-column: 2/3;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*Blog*/
+.section-blog {
+    display: flex;   
+    justify-content: center;
+    align-items: center;
+    margin: 1.8rem 0 1.8rem 0 ;
+}
+.titulos-blog {
+    text-align: center;
+    font-family: "Calistoga", serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    font-style: normal;
+    color: #000066;
+    margin-bottom: .9375rem;
+}
+
+.blog-article {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    max-width: 550px;
+    margin-left: 1.875rem;
+}
+.button-container{
+    display: flex;
+    justify-content: center;
+    margin-top: .625rem;
+}
+button {
+    background-color: #000066;
+    display:inline-block;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: .6875rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #6A74B9;
+}
+
+section article p {
+    font-family: "Inter", sans-serif;
+    color: #000066;
+    font-size: .6875rem;
+}
+
+
+/*  RESPONSIVE barra navegacion tablet*/
+@media (max-width: 768px) {
+    .header {
+        padding: .3125rem .625rem;
+    }
+    
+    .nav {
+        padding: 0 1.25rem;
+    }
+    
+    .nav-links li a {
+        font-size: 10pt;
+        padding: .75rem;
+    }
+    
+    header nav a img {
+        max-width: 3.75rem;
+    }
+    
+    header nav div a img {
+        max-width: 1.875rem;
+        height: auto;
+        margin: 0;
+    }
+    
+    .carrito {
+        display: flex;
+        align-items: center;
+        gap: .3125rem;
+    }
+    
+    
+    header div p {
+        font-family: "Barlow Condensed", sans-serif;
+        color: #000066;
+        font-size: .9375rem;
+    }
+
+} 
+
+/*  RESPONSIVE para tablets contacto*/
+@media (max-width: 960px) {
+    .section-form {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 2rem;
+    }
+    .form-inputs {
+        width: 26.5625rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .grid-container {
+        display: grid;
+        width: 100%;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 5% 35% 20% 20% 20% ;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        
+    }
+    .grid-img {
+        padding: 0;
+        grid-area: 2/2/2/3;
+        order: 1;
+        align-self: baseline;
+    }
+    .fondo-texto-contacto{
+        grid-area: 1/1/6/6;
+    }
+    .grid-img img {
+        max-width: 6.875rem;
+    }
+    .grid-h1 {
+        padding-top: 1.25rem;
+        padding-bottom: 1.875rem;
+    }
+}
+
+/*  RESPONSIVE para mobile L */
+@media (max-width: 450px) {
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .nav-links li {
+        padding: .3125rem
+    }
+   .grid-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem;
+    }
+
+    .grid-img,
+    .fondo-texto-contacto {
+        width: 100%;
+        order: unset;
+        margin-bottom: 1rem;
+    }
+
+    .grid-img img {
+        max-width: 10.625rem;
+    }
+
+    .grid-h1 {
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    .form-inputs {
+        width: 21.875rem;
+    }
+
+    /*Mobile blog*/
+    .section-blog {
+        display: flex;
+        flex-wrap: wrap;
+
+    }
+        .titulos-blog {
+            text-align: center;
+            font-size: 1rem;
+            margin-bottom: .9375rem;
+            margin-top: .75rem;
+        }
+        
+        .titulo-fondo-blanco {
+            padding: .75rem;
+            font-size: 1.125rem;
+        }
+}
+/*Footer*/
+.footer {
+    background-color: #000066;
+}
+
+.footer div {
+    display: flex;
+    justify-content: flex-end;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+footer div a {
+    text-decoration: none;
+}
+
+footer div a img {
+    max-height: 2.5rem;
+    width: auto;
+}
