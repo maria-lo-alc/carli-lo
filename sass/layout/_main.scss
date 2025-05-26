@@ -1,0 +1,31 @@
+.bordados-index {
+        width: 100%;
+        display: block;   
+}
+
+.fondo-titulo-index {
+    background-image: url(../assets/img/fondohojitas.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 1.875rem 0 1.875rem 0;
+    @include flex(row, nowrap, center, center, 0px);
+}
+
+.fondo-titulo-paginas {
+    @extend.fondo-titulo-index;
+    background-image: url(../assets/img/fondohojitaspaginas.png);
+    padding: 30px;
+}
+
+.titulo-fondo-blanco {
+    @include fondo($fondo-titulos, 50px, 1.25rem);
+    @include text(1.5rem, "Calistoga", 400, normal, center, $textos-azul);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.fondo-azul-subtitulo {
+    @include flex(row, nowrap, center, center, 0px);
+    background-color: $fondo-azul;
+    padding: 30px;
+}

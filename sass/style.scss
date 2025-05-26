@@ -1,0 +1,15 @@
+/*Utilities*/
+@import"./utilities/mixins";
+@import"./utilities/variables";
+/*Base*/
+@import"./base/generales";
+@import"./base/tipografias";
+/*Layout*/
+@import"./layout/header";
+@import"./layout/main";
+@import"./layout/blog";
+@import"./layout/contacto";
+@import"./layout/footer";
+/*Componentes*/
+@import"./componentes/cards";
+@import"./componentes/nav";

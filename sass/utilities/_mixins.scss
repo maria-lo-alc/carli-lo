@@ -1,0 +1,46 @@
+@mixin flex ($direction, $wrap, $justify, $align, $gap){
+display:flex;
+flex-direction: $direction;
+flex-wrap: $wrap;
+justify-content: $justify;
+align-items: $align;
+gap: $gap;
+}
+
+@mixin text ($size, $family, $weight, $style, $align, $color){
+    font-size: $size;
+    font-family: $family;
+    font-weight: $weight;
+    font-style: $style;
+    text-align: $align;
+    color: $color;
+}
+
+@mixin fondo ($color, $radio, $padding ){
+    background-color: $color;
+    border-radius: $radio;
+    padding: $padding;
+}
+
+@mixin fondo2 ($size, $position, $repeat){
+    background-size: $size;
+    background-position: $position;
+    background-repeat: $repeat;
+}
+
+@mixin boton ( $padding, $size){
+    cursor: pointer;
+    background-color: $textos-azul;
+    color: $fondo-titulos;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-family: $tipo-textos;
+    font-size: $size;
+}
+
+@mixin grid ($columns){
+    display: grid;
+    width: 100%;
+    grid-template-columns: $columns;
+}

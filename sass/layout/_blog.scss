@@ -1,0 +1,63 @@
+.section-blog {
+    @include flex(row, nowrap, center, center, 0px);
+    margin: 1.8rem 0 1.8rem 0;
+
+    article {
+        @include flex(column, nowrap, center, center, 0px);
+        max-width: 550px;
+        margin-left: 1.875rem;
+
+        h2 {
+            @include text(1.25rem, "Calistoga", 400, normal, center, $textos-azul);
+            margin-bottom: .9375rem;
+        }
+
+        p {
+            @include text(1rem, $tipo-textos, 200, normal, center, $textos-azul);
+        }
+
+        div {
+            @include flex(row, nowrap, center, center, 0px);
+            margin-top: .625rem;
+
+            button {
+                @include boton (0.5rem 1rem, 0.68rem);
+                transition: background-color 0.3s ease;
+                display: inline-block;
+
+
+            }
+
+            button:hover {
+                background-color: #6A74B9;
+            }
+
+        }
+    }
+}
+
+@media (max-width: 450px) {
+
+    .titulo-fondo-blanco {
+        padding: .75rem;
+        font-size: 1.125rem;
+    }
+
+
+    .section-blog {
+        display: flex;
+        flex-wrap: wrap;
+
+        article {
+            h2 {
+                text-align: center;
+                font-size: 1rem;
+                margin-bottom: .9375rem;
+                margin-top: .75rem;
+
+            }
+        }
+
+    }
+
+}

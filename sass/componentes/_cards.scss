@@ -1,0 +1,72 @@
+.products {
+    @include flex(row, wrap, center, stretch, 2.8125rem);
+    padding: 1.875rem;
+
+    article {
+        @include flex(column, nowrap, flex-start, center, 0px);
+        max-width: 16.875rem;
+        text-align: center;
+
+        a {
+            img {
+                width: 100%;
+                height: auto;
+                display: block;
+                border-radius: 8px;
+                margin-bottom: .9375rem;
+
+                &:hover {
+                    animation: scale-up-bottom 0.5s both;
+                    animation: scale-up-bottom 0.5s both;
+                }
+
+                @-webkit-keyframes scale-up-bottom {
+                    0% {
+                        -webkit-transform: scale(1);
+                        transform: scale(1);
+                        -webkit-transform-origin: 50% 100%;
+                        transform-origin: 50% 100%;
+                    }
+
+                    100% {
+                        -webkit-transform: scale(1.05);
+                        transform: scale(1.05);
+                        -webkit-transform-origin: 50% 100%;
+                        transform-origin: 50% 100%;
+                    }
+                }
+
+                @keyframes scale-up-bottom {
+                    0% {
+                        -webkit-transform: scale(1);
+                        transform: scale(1);
+                        -webkit-transform-origin: 50% 100%;
+                        transform-origin: 50% 100%;
+                    }
+
+                    100% {
+                        -webkit-transform: scale(1.05);
+                        transform: scale(1.05);
+                        -webkit-transform-origin: 50% 100%;
+                        transform-origin: 50% 100%;
+                    }
+                }
+
+
+
+            }
+
+            h2,
+            h3 {
+                @include text(1.37rem, "Calistoga", 400, normal, center, $titulos-naranja);
+            }
+        }
+
+        p {
+            margin-top: 0.5rem;
+            font-family: $tipo-textos;
+            color: $textos-azul;
+            font-size: 1rem;
+        }
+    }
+}
